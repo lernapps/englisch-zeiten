@@ -1,8 +1,8 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title: Das brauchst du hier
-description: Die englischen Pronomen noch einmal kurz, bevor Mr Hill den Zeitstrahl aufhängt.
+description: Die englischen Pronomen noch einmal kurz, bevor die Karten am Zeitstrahl hängen.
 recap: englisch/personalpronomen
-scope: Die Seite wiederholt nur die Personalpronomen als Subjekt (I, you, he, she, it, we, they) und zeigt den leeren Zeitstrahl, an dem die Zeichen der nächsten Seiten hängen. Links liegt das Frühere, rechts das Spätere, in der Mitte steht now. Neue Inhalte gibt es nicht, auch keine Übung.
+scope: Die Seite wiederholt nur die Personalpronomen als Subjekt (I, you, he, she, it, we, they). Neue Inhalte gibt es nicht, auch keine Übung.
 blocks:
   - type: section
     id: einstieg
@@ -23,26 +23,3 @@ blocks:
           - [they, sie (mehrere)]
       - type: text
         text: Nicht sicher? Wiederhole es auf der [Seite zu den Personalpronomen](https://lernapps.net/apps/map/englisch/c/personalpronomen/) der Lernlandkarte.
-  - type: section
-    id: kinder
-    title: Wer hängt die Karten auf?
-    blocks:
-      - type: text
-        text: |
-          **Sophie** kommt aus Deutschland und wohnt bei der Familie Parker, mit **Ellie** und **Peter**. **Amir** ist ein Freund, **Mr Hill** der Englischlehrer.
-      - type: text
-        text: "An der Wand hängen das **Klassenzimmer-Poster** (Wörter und Formen) und der **Schulkalender** (Zeitangaben und Geburtstage)."
-  - type: section
-    id: strahl
-    title: Der leere Zeitstrahl
-    blocks:
-      - type: text
-        text: "Mr Hill hängt einen langen Streifen an die Wand, den **Zeitstrahl**. Links liegt das, was früher war, rechts das, was später kommt. In der Mitte steht **now**, das heißt „jetzt“."
-      - type: figure
-        image: images/zeitstrahl-leer.svg
-        alt: Ein Zeitstrahl von links nach rechts. Links steht früher, rechts später, in der Mitte steht ein roter Strich mit now. Sonst ist der Strahl leer.
-        caption: Der Strahl ist noch leer. Links früher, rechts später, in der Mitte now.
-        source: eigene Zeichnung
-        licence: CC-BY-4.0
-      - type: text
-        text: Die Kinder hängen jetzt Karten auf. Jede englische Zeitform bekommt ein eigenes Zeichen, das du Seite für Seite kennenlernst.

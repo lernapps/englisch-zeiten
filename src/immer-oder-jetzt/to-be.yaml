@@ -8,6 +8,14 @@ blocks:
     id: einstieg
     title: Wer ist wer am Zeitstrahl?
     blocks:
+      - type: text
+        text: "Mr Hill hängt einen langen Streifen an die Wand, den **Zeitstrahl**. Links liegt das, was früher war, rechts das, was später kommt. In der Mitte steht **now**, das heißt „jetzt“. Die Kinder hängen Karten auf, und jede englische Zeitform bekommt ein eigenes Zeichen."
+      - type: figure
+        image: images/zeitstrahl-leer.svg
+        alt: Ein Zeitstrahl von links nach rechts. Links steht früher, rechts später, in der Mitte steht ein roter Strich mit now. Sonst ist der Strahl leer.
+        caption: Der Strahl ist noch leer. Links früher, rechts später, in der Mitte now.
+        source: eigene Zeichnung
+        licence: CC-BY-4.0
       - type: figure
         image: images/szene-to-be.svg
         alt: Sophie, Ellie, Amir und Peter stehen im Klassenzimmer. In einer Sprechblase über Sophie steht „I am Sophie. I am eleven.“
